@@ -1,0 +1,10 @@
+{
+  "name": "OrderTrace",
+  "description": "Every message. Every change. One correct order. Multimodal order verification, temporal revision tracking, and conflict resolution for Sri Lankan commerce.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
